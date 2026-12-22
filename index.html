@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Johannes Fuchssteiner – Apps aus dem Mostviertel | FahrMit · FoodMap · WorkMit</title>
+<meta name="description" content="FahrMit, FoodMap und WorkMit – kostenlose Apps aus dem Mostviertel: Mitfahren & Kosten teilen, Lebensmittel retten, Jobs & Lehrstellen finden. Für iPhone und Android.">
+<meta property="og:title" content="Apps aus dem Mostviertel – FahrMit · FoodMap · WorkMit">
+<meta property="og:description" content="Mitfahren, Lebensmittel retten, Jobs finden – kostenlos für iPhone & Android.">
+<meta property="og:image" content="https://johannesfuchssteiner-ctrl.github.io/banner.jpg">
+<meta property="og:url" content="https://johannesfuchssteiner-ctrl.github.io/">
+<meta property="og:type" content="website">
+<link rel="icon" href="fahrmit.png">
+<style>
+  :root { --ink:#1f2a24; --muted:#5d6b63; --bg:#f6f4ee; --card:#fff; --line:#e6e2d8; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--ink); line-height:1.5; }
+  body:not(.en) [data-en] { display:none !important; }
+  body.en [data-de] { display:none !important; }
+  .wrap { max-width:760px; margin:0 auto; padding:0 18px; }
+  header { padding:52px 0 18px; text-align:center; }
+  .lang { position:absolute; top:14px; right:16px; font-size:13px; border:1px solid var(--line); background:#fff; border-radius:16px; padding:5px 12px; cursor:pointer; color:var(--muted); }
+  h1 { font-size:clamp(24px,5vw,34px); line-height:1.2; }
+  .sub { color:var(--muted); margin-top:8px; font-size:16px; }
+  .banner { display:block; width:100%; border-radius:18px; margin:22px 0 6px; box-shadow:0 14px 34px -20px rgba(0,0,0,.45); }
+  .apps { display:grid; gap:16px; margin:22px 0 10px; }
+  .app { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:18px; display:grid; grid-template-columns:76px 1fr; gap:16px; align-items:start; }
+  .app img { width:76px; height:76px; border-radius:18px; }
+  .app h2 { font-size:21px; }
+  .app p { color:var(--muted); font-size:15px; margin:4px 0 12px; }
+  .btns { display:flex; flex-wrap:wrap; gap:8px; }
+  .btn { display:inline-flex; align-items:center; gap:6px; text-decoration:none; font-weight:600; font-size:14px; padding:9px 14px; border-radius:12px; color:#fff; }
+  .btn.alt { background:#fff; border:1.5px solid var(--line); color:var(--ink); }
+  .fahrmit .btn:not(.alt) { background:#1D9E75; }
+  .foodmap .btn:not(.alt) { background:#2E9B4E; }
+  .workmit .btn:not(.alt) { background:#2d6a9f; }
+  .about { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:18px; margin:6px 0 24px; font-size:15px; color:var(--muted); }
+  .about strong { color:var(--ink); }
+  footer { font-size:13px; color:var(--muted); text-align:center; padding:10px 0 34px; }
+  footer a { color:var(--muted); }
+  @media (max-width:480px) { .app { grid-template-columns:60px 1fr; } .app img { width:60px; height:60px; border-radius:14px; } }
+</style>
+</head>
+<body>
+<button class="lang" onclick="document.body.classList.toggle('en')"><span data-de>English</span><span data-en>Deutsch</span></button>
+<div class="wrap">
+  <header>
+    <h1><span data-de>Apps aus dem Mostviertel</span><span data-en>Apps from Lower Austria</span></h1>
+    <p class="sub"><span data-de>Kostenlos für iPhone &amp; Android – von Johannes Fuchssteiner aus Purgstall</span><span data-en>Free for iPhone &amp; Android – by Johannes Fuchssteiner from Purgstall, Austria</span></p>
+    <img class="banner" src="banner.jpg" alt="FahrMit, FoodMap und WorkMit">
+  </header>
+
+  <section class="apps">
+    <div class="app fahrmit">
+      <img src="fahrmit.png" alt="FahrMit Icon">
+      <div>
+        <h2>🚗 FahrMit</h2>
+        <p><span data-de>Gemeinsam fahren, Kosten teilen. Die Mitfahr-App für Pendler, Nachbarn und alle, wenn Öffis oder Taxi nicht weiterhelfen.</span><span data-en>Ride together, share the costs. The carpooling app for commuters, neighbours and everyone when public transport doesn't help.</span></p>
+        <div class="btns">
+          <a class="btn" href="https://apps.apple.com/at/app/id6832010509" target="_blank" rel="noopener">🍏 App Store</a>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.johannesfuchssteiner.fahrmit" target="_blank" rel="noopener">▶ Google Play</a>
+          <a class="btn alt" href="https://johannesfuchssteiner-ctrl.github.io/fahrmit-landing/"><span data-de>Mehr Infos</span><span data-en>More info</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="app foodmap">
+      <img src="foodmap.png" alt="FoodMap Icon">
+      <div>
+        <h2>🍎 FoodMap</h2>
+        <p><span data-de>Lebensmittel retten statt wegwerfen: verschenken oder günstig verkaufen – privat, Hof &amp; Betrieb. Auf der Karte in deiner Nähe.</span><span data-en>Rescue food instead of wasting it: give away or sell at a discount – private, farm &amp; business. On the map near you.</span></p>
+        <div class="btns">
+          <a class="btn" href="https://apps.apple.com/at/app/id6828145110" target="_blank" rel="noopener">🍏 App Store</a>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.johannesfuchssteiner.foodmap" target="_blank" rel="noopener">▶ Google Play</a>
+          <a class="btn alt" href="https://johannesfuchssteiner-ctrl.github.io/foodmap-landing/"><span data-de>Mehr Infos</span><span data-en>More info</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="app workmit">
+      <img src="workmit.png" alt="WorkMit Icon">
+      <div>
+        <h2>🔧 WorkMit</h2>
+        <p><span data-de>Jobs, Lehrstellen, Praktika &amp; Saisonarbeit in deiner Region – Betriebe und Fachkräfte direkt, ohne Vermittler, ohne Provision.</span><span data-en>Jobs, apprenticeships, internships &amp; seasonal work in your region – businesses and skilled workers connect directly, no agency, no commission.</span></p>
+        <div class="btns">
+          <a class="btn" href="https://apps.apple.com/at/app/id6833658103" target="_blank" rel="noopener">🍏 App Store</a>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.johannesfuchssteiner.flexwork" target="_blank" rel="noopener">▶ Google Play</a>
+          <a class="btn alt" href="https://johannesfuchssteiner-ctrl.github.io/workmit-landing/"><span data-de>Mehr Infos</span><span data-en>More info</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="about">
+    <span data-de><strong>Über mich:</strong> Ich bin Johannes aus Purgstall an der Erlauf und entwickle diese Apps neben meinem Beruf als Automatisierungstechniker. Mein Ziel: Menschen in der Region verbinden – beim Fahren, beim Lebensmittelretten und bei der Arbeit. Ideen oder Feedback? Schreib mir gern!</span>
+    <span data-en><strong>About me:</strong> I'm Johannes from Purgstall in Lower Austria and I build these apps alongside my job as an automation technician. My goal: connecting people in the region – when driving, rescuing food and at work. Ideas or feedback? Just write to me!</span>
+  </div>
+
+  <footer>
+    <p>© 2026 Johannes Fuchssteiner ·
+      <a href="https://sites.google.com/view/fahrmit-impressum/startseite" target="_blank" rel="noopener">Impressum FahrMit</a> ·
+      <a href="https://sites.google.com/view/foodmap-rechtliches/impressum" target="_blank" rel="noopener">FoodMap</a> ·
+      <a href="https://sites.google.com/view/flexwork-datenschutz/impressum" target="_blank" rel="noopener">WorkMit</a>
+    </p>
+    <p style="margin-top:6px">
+      <a href="mailto:fahrmit.app.austria@gmail.com">fahrmit.app.austria@gmail.com</a> ·
+      <a href="mailto:foodmap.app.austria@gmail.com">foodmap.app.austria@gmail.com</a> ·
+      <a href="mailto:workmit.app.austria@gmail.com">workmit.app.austria@gmail.com</a>
+    </p>
+  </footer>
+</div>
+<script>
+  var l=(navigator.language||"de").toLowerCase();
+  if(l.indexOf("de")!==0) document.body.classList.add("en");
+</script>
+</body>
+</html>
